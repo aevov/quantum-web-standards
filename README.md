@@ -1,0 +1,75 @@
+# Quantum Web Standards
+
+**Official specifications for the Quantum Web (Web 5) naming infrastructure.**
+
+---
+
+## Overview
+
+This repository contains the protocol specifications for the QDP (Quantum Domain Protocol) ecosystem, the next-generation naming system for the decentralized, quantum-secured internet.
+
+## Specifications
+
+| Specification | Description | Status |
+|---------------|-------------|--------|
+| [QNS Protocol](qns-protocol/) | Resolution protocol for `.q` domains | v1.0 Stable |
+| [QDR Format](qdr-format/) | Data format for domain records | v1.0 Stable |
+| [QDP Framework](qdp-framework/) | Overall architecture and vision | v0.1 Draft |
+
+## Quick Links
+
+| Component | Description |
+|-----------|-------------|
+| **QNS** | Quantum Name Service — resolves `.q` domains |
+| **QDR** | Quantum Domain Record — structured data format |
+| **QDP** | Quantum Domain Protocol — umbrella framework |
+
+## Architecture
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                     QDP FRAMEWORK                           │
+│                   (Vision & Architecture)                   │
+├─────────────────────────────────────────────────────────────┤
+│    ┌─────────────────┐         ┌─────────────────┐         │
+│    │   QNS Protocol  │         │   QDR Format    │         │
+│    │   (Resolution)  │◄───────▶│   (Records)     │         │
+│    └─────────────────┘         └─────────────────┘         │
+└─────────────────────────────────────────────────────────────┘
+```
+
+## Standards Track
+
+These specifications are being prepared for IETF submission:
+
+- **2026 Q1:** Internet-Draft submission
+- **2026 Q3:** IRTF review
+- **2027:** Proposed Standard RFC
+
+## Implementation
+
+**Official SDKs:**
+- JavaScript: `@cr8os/qns-sdk`
+- CLI: `cr8 domain`
+- Browser Extension: Chrome, Firefox, Edge
+
+**API Endpoint:**
+```
+https://qns.cr8os.cloud/v1/
+```
+
+## License
+
+All specifications are released under [CC BY 4.0](LICENSE).
+
+Implementation remains proprietary to Cr8OS Cloud.
+
+## Links
+
+- **Cr8OS Cloud:** https://cr8os.cloud
+- **QuantumCloud:** https://quantumcloud.one
+- **Documentation:** https://docs.qns.cr8os.cloud
+
+---
+
+*© 2026 Cr8OS Cloud. All rights reserved.*
