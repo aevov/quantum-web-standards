@@ -16,7 +16,7 @@ This repository contains the protocol specifications for the QDP (Quantum Domain
 | [QDR Format](qdr-format/) | Data format for domain records | v1.0 Stable |
 | [QDP Framework](qdp-framework/) | Overall architecture and vision | v0.1 Draft |
 | [Wave Ladder](WAVE-LADDER.md) | The waves of AI, the waves of the web, and the AUF quantum-web ladder | v1.0 |
-| [Reference Index](REFERENCES.md) | All wave-ladder repositories on github.com/aevov | v1.2 |
+| [Reference Index](REFERENCES.md) | All wave-ladder repositories on github.com/aevov | v1.3 |
 
 ## Quick Links
 

@@ -1,6 +1,6 @@
 # Repository Reference Index: The Wave Ladder on github.com/aevov
 
-Repository: quantum-web-standards. Status: index, v1.2, 2026-12-09.
+Repository: quantum-web-standards. Status: index, v1.3, 2026-12-09.
 Account: github.com/aevov (178 repositories as of 2026-12-09).
 
 This index names every repository referenced by WAVE-LADDER.md, grouped by wave
@@ -147,8 +147,10 @@ Generation archives:
   quantum-internet/DELINEATION.md section 8.
 - Generated-paper archive: auf-papers/papers-2026-10-12/PAPER-MANIFEST.md lists 58
   PDFs (57 published, 1 superseded record-only) with byte length and sha256 per file,
-  as published at auf-papers commit `38f6b02dfe14b0ae4ee9bd9cd8f920cd9e1583cb`
-  (2026-12-09). The manifest is the digest key for the bundle; the PDFs are sealed
+  as published at auf-papers commit `4ff130a0c07a10eb9295c3ad45223f77c12646e6`
+  (2026-12-09; bundle added at `38f6b02dfe14b0ae4ee9bd9cd8f920cd9e1583cb`, PDF digests
+  unchanged between the two). The manifest is the digest key for the bundle and records
+  the issue dates printed in the four legal-administrative notices; the PDFs are sealed
   artifacts and are not edited in place.
 
 ## Document history
@@ -161,3 +163,6 @@ Generation archives:
 - v1.2, 2026-12-09: pointed the auf-papers row at chapters 01–52 and added the
   cross-rung reference to the Oct–Dec 2026 generated-paper manifest and its
   commit digest anchor.
+- v1.3, 2026-12-09: re-pointed the manifest anchor to auf-papers commit 4ff130a,
+  which adds the notice issue-date record and the [NAME-FORM] description change;
+  the published PDF digests are unchanged from 38f6b02.
