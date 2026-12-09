@@ -1,6 +1,6 @@
 # Repository Reference Index: The Wave Ladder on github.com/aevov
 
-Repository: quantum-web-standards. Status: index, v1.0, 2026-12-09.
+Repository: quantum-web-standards. Status: index, v1.2, 2026-12-09.
 Account: github.com/aevov (178 repositories as of 2026-12-09).
 
 This index names every repository referenced by WAVE-LADDER.md, grouped by wave
@@ -39,7 +39,7 @@ Theory and framework:
 |---|---|---|
 | [afolabi-unified-framework](https://github.com/aevov/afolabi-unified-framework) | PUBLIC | AUF root repository — physics-first foundation |
 | [auf-intelligence-suite](https://github.com/aevov/auf-intelligence-suite) | PUBLIC | Computationally verifiable AUF implementation |
-| [auf-papers](https://github.com/aevov/auf-papers) | PUBLIC | AUF paper collection |
+| [auf-papers](https://github.com/aevov/auf-papers) | PUBLIC | AUF paper collection — chapters 01–52 plus the digest-locked Oct–Dec 2026 bundle |
 | [quantum-mirror-theory](https://github.com/aevov/quantum-mirror-theory) | PUBLIC | QMT — DOI 10.5281/zenodo.18407686 |
 | [ResonancePhysics](https://github.com/aevov/ResonancePhysics) | PUBLIC | Resonance Physics / AFT wave classification — DOI 10.5281/zenodo.18913463 |
 | [alexandria-hub](https://github.com/aevov/alexandria-hub) | PUBLIC | Lineage hub for the Fourth Wave of Computing |
@@ -145,6 +145,11 @@ Generation archives:
 - Generation lineage chain: wakanda-tech-3.0 → wakanda-tech-4.0 → wakanda-tech-5.0.
 - Lineage progression table (Web3 NeuroSymbolic line to the two-layer position):
   quantum-internet/DELINEATION.md section 8.
+- Generated-paper archive: auf-papers/papers-2026-10-12/PAPER-MANIFEST.md lists 58
+  PDFs (57 published, 1 superseded record-only) with byte length and sha256 per file,
+  as published at auf-papers commit `38f6b02dfe14b0ae4ee9bd9cd8f920cd9e1583cb`
+  (2026-12-09). The manifest is the digest key for the bundle; the PDFs are sealed
+  artifacts and are not edited in place.
 
 ## Document history
 
@@ -153,3 +158,6 @@ Generation archives:
 - v1.1, 2026-12-09: added quantum-internet (new public repo, quantum internet vs
   quantum web delineation) and qnc-native (private, hybrid post-quantum record
   signing for the QNS naming layer).
+- v1.2, 2026-12-09: pointed the auf-papers row at chapters 01–52 and added the
+  cross-rung reference to the Oct–Dec 2026 generated-paper manifest and its
+  commit digest anchor.
