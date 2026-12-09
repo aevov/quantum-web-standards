@@ -285,9 +285,13 @@ and transport layer for an agent-populated web (section 4). They are complementa
 to, and not a subset of, the physical-layer quantum-internet program in the
 literature above; no claim of entanglement-level hardware operation is made in this
 repository. The designated home of the quantum-internet side of this boundary, and
-the full delineation document (criteria table, intersection rules, priority
-anchors), is the quantum-internet repository:
-https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md.
+the full delineation document (criteria table, failure modes, governance tracks,
+lineage, priority anchors), is the quantum-internet repository:
+https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md. The primary
+source of the boundary is Afolabi (2026), "The Quantum Internet and the Quantum
+Web: Two Different Paradigms — Why Conflating Them Costs Both" (June 2026,
+CC BY 4.0), version-locked with its sha256 at
+quantum-internet/paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf.
 
 ---
 
@@ -302,6 +306,8 @@ https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md.
 - Priority anchors: the Zenodo DOIs and repository creation dates carry the
   publication timeline. This document reproduces no mechanism detail beyond what
   those records already state publicly.
+- The internal primary source for the section 7 boundary is the June 2026
+  two-layer paper cited there, version-locked in the quantum-internet repository.
 
 ## 9. Document history
 

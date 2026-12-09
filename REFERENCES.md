@@ -114,6 +114,7 @@ Substrate and OS:
 | [cr8oskernel](https://github.com/aevov/cr8oskernel) | PRIVATE | cr8OS quantum-native kernel |
 | [Cr8OS-3.0](https://github.com/aevov/Cr8OS-3.0) | PRIVATE | cr8OS 3.0 |
 | [cr8osQ-main](https://github.com/aevov/cr8osQ-main) | PRIVATE | Quantum native OS — Aev mesh + quantumfs + AevIP |
+| [luci-qip](https://github.com/aevov/luci-qip) | PRIVATE | Luci QIP — quantum internet infrastructure (AFT-v3 transport); the infrastructure layer of the two-layer position |
 | [quantumedge](https://github.com/aevov/quantumedge) | PRIVATE | Quantum edge |
 | [aevq](https://github.com/aevov/aevq) | PRIVATE | AEVQ |
 | [senton-studio](https://github.com/aevov/senton-studio) | PRIVATE | Senton Studio desktop host |
@@ -137,7 +138,13 @@ Generation archives:
 
 - Medium archive of intent: medium.com/@wpwakanda (archived record; not a repository).
 - Zenodo records: DOIs named in WAVE-LADDER.md section 5.
+- The two-layer paper: Afolabi (2026), "The Quantum Internet and the Quantum Web",
+  June 2026, CC BY 4.0 — version-locked at
+  quantum-internet/paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf,
+  sha256 `27b0794312850dda7a541d4040a0828aa2c62dcc3aba777bd1adcf02f639e857`.
 - Generation lineage chain: wakanda-tech-3.0 → wakanda-tech-4.0 → wakanda-tech-5.0.
+- Lineage progression table (Web3 NeuroSymbolic line to the two-layer position):
+  quantum-internet/DELINEATION.md section 8.
 
 ## Document history
 
