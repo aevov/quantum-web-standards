@@ -1,6 +1,6 @@
 # Repository Reference Index: The Wave Ladder on github.com/aevov
 
-Repository: quantum-web-standards. Status: index, v1.4, 2026-12-09.
+Repository: quantum-web-standards. Status: index, v1.5, 2026-12-09.
 Account: github.com/aevov (178 repositories as of 2026-12-09).
 
 This index names every repository referenced by WAVE-LADDER.md, grouped by wave
@@ -93,7 +93,7 @@ Specifications (this repository and siblings):
 | [qns-specification](https://github.com/aevov/qns-specification) | PUBLIC | QNS foundation specification |
 | [qns](https://github.com/aevov/qns) | PUBLIC | Quantum Name Service — `.q` domain naming infrastructure for Web 5 |
 | [q3-storage-specification](https://github.com/aevov/q3-storage-specification) | PUBLIC | Q3 storage specification |
-| [qnc-native](https://github.com/aevov/qnc-native) | PUBLIC | Hybrid post-quantum record signing for the QNS naming layer — ML-DSA-65 bound to BIP-340. Made readable without credentials 2026-12-09 at commit `d5f2a03`; it carries the dated dependency-pin record that predates the 2026-11-30 Anthropic lattices release, with its tests and mutation sweep, and `PROVENANCE.md` there separates the anchors a stranger can open from the ones held in the private `cr8OS-complete-quantum` |
+| [qnc-native](https://github.com/aevov/qnc-native) | PUBLIC | Hybrid post-quantum record signing for the QNS naming layer — ML-DSA-65 bound to BIP-340. Made readable without credentials 2026-12-09 at commit `d5f2a03`, tip `74742d7`; it carries the dated dependency-pin record that predates the 2026-11-30 Anthropic lattices release, with its 15 test rows and the 5-mutant sweep of `tools/teeth-sweep.sh` (the separate `tools/qns-pq-teeth.sh` sweep belongs to the private checkout and is not in this repository), and `PROVENANCE.md` there separates the anchors a stranger can open from the ones held in the private `cr8OS-complete-quantum` |
 | [quantum-domains-extension](https://github.com/aevov/quantum-domains-extension) | PUBLIC | Browser extension for native quantum domains |
 
 Ecosystem and clients:
@@ -101,8 +101,8 @@ Ecosystem and clients:
 | Repository | Visibility | Role |
 |---|---|---|
 | [the-luci-project](https://github.com/aevov/the-luci-project) | PRIVATE | Ecosystem hub — entry point to the Quantum Web (Web 5.0) |
-| [lucia-browser](https://github.com/aevov/lucia-browser) | PUBLIC | Lucia — open-source community browser edition |
-| [luci-browser](https://github.com/aevov/luci-browser) | PRIVATE | Luci browser |
+| [lucia-browser](https://github.com/aevov/lucia-browser) | PUBLIC | Lucia — open-source community browser edition. One of two repositories whose names differ by one letter; this is the published one (read 2026-12-09T23:41:04Z: anonymous HTTP 200, `visibility public`, last push 2026-02-12T13:21:05Z) |
+| [luci-browser](https://github.com/aevov/luci-browser) | PRIVATE | Luci browser — a separate repository, not a spelling variant of the row above. Last push 2026-09-22T05:09:46Z. The private status is an authenticated read from the account's own token: to an unauthenticated client this name returns 404, which does not distinguish a private repository from an absent one |
 | [luci-premium-hub](https://github.com/aevov/luci-premium-hub) | PUBLIC | Luci premium hub |
 | [aevovq3-quantum](https://github.com/aevov/aevovq3-quantum) | PRIVATE | Quantum-network build served over HTTQ + AFT-Q + BIDC |
 
@@ -174,3 +174,15 @@ Generation archives:
   `aevov-priority-dossier` remain private, so the anchors inside those two repositories stay
   unreadable from outside; that split is stated in qnc-native's own PROVENANCE.md rather than left
   for a reader to discover.
+- v1.5, 2026-12-09: the two browser rows now say they are two repositories. They had read as one
+  entry duplicated under a near-identical name. An authenticated read at 2026-12-09T23:41:04Z
+  settles it: `aevov/lucia-browser` is public (anonymous HTTP 200, last push
+  2026-02-12T13:21:05Z) and `aevov/luci-browser` is a separate private repository (last push
+  2026-09-22T05:09:46Z), so neither row is a spelling variant of the other and both stay. The
+  private status is a read from the account's own token and is not reproducible by a stranger:
+  an unauthenticated client sees 404 for that name, which does not distinguish private from
+  absent. Same pass, two follow-ups elsewhere in the estate: qnc-native's tip moved from
+  `d5f2a03` to `74742d7` (`19089f4` replaced a host path that PROVENANCE.md's own removal check
+  printed, and `74742d7` replaced a timestamp written from memory with the correcting commit's
+  name), and the published `wakanda-tech-4.0` README stopped directing readers at two
+  repositories that return 404 to an anonymous client.
