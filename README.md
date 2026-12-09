@@ -27,6 +27,16 @@ This repository contains the protocol specifications for the QDP (Quantum Domain
 | **QDP** | Quantum Domain Protocol — umbrella framework |
 | **Wave Ladder** | Context document: external AI/web wave literature mapped to the AUF wave ladder |
 
+## Related Repositories
+
+| Repository | Visibility | Role |
+|-----------|-------------|------|
+| [quantum-internet](https://github.com/aevov/quantum-internet) | PUBLIC | The physical-layer quantum internet program and its delineation from the quantum web |
+| [qns-specification](https://github.com/aevov/qns-specification) | PUBLIC | QNS protocol specification (distribution copy) |
+| [qns](https://github.com/aevov/qns) | PUBLIC | Quantum Name Service — `.q` naming infrastructure |
+| [httq-proto](https://github.com/aevov/httq-proto) | PUBLIC | HTTQ — Hyper-Text Transport Quantum specification |
+| [qnc-native](https://github.com/aevov/qnc-native) | PRIVATE | Hybrid post-quantum record signing (ML-DSA-65 bound to BIP-340) for the QNS naming layer |
+
 ## Architecture
 
 ```

@@ -284,7 +284,10 @@ Positioning statement: the quantum-web specifications here are a mesh-native nam
 and transport layer for an agent-populated web (section 4). They are complementary
 to, and not a subset of, the physical-layer quantum-internet program in the
 literature above; no claim of entanglement-level hardware operation is made in this
-repository.
+repository. The designated home of the quantum-internet side of this boundary, and
+the full delineation document (criteria table, intersection rules, priority
+anchors), is the quantum-internet repository:
+https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md.
 
 ---
 

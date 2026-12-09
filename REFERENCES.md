@@ -89,9 +89,11 @@ Specifications (this repository and siblings):
 | Repository | Visibility | Role |
 |---|---|---|
 | [quantum-web-standards](https://github.com/aevov/quantum-web-standards) | PUBLIC | This repository — QNS protocol, QDR format, QDP framework, wave-ladder context |
+| [quantum-internet](https://github.com/aevov/quantum-internet) | PUBLIC | The physical-layer quantum internet program and its delineation from the quantum web |
 | [qns-specification](https://github.com/aevov/qns-specification) | PUBLIC | QNS foundation specification |
 | [qns](https://github.com/aevov/qns) | PUBLIC | Quantum Name Service — `.q` domain naming infrastructure for Web 5 |
 | [q3-storage-specification](https://github.com/aevov/q3-storage-specification) | PUBLIC | Q3 storage specification |
+| [qnc-native](https://github.com/aevov/qnc-native) | PRIVATE | Hybrid post-quantum record signing for the QNS naming layer — ML-DSA-65 bound to BIP-340 |
 | [quantum-domains-extension](https://github.com/aevov/quantum-domains-extension) | PUBLIC | Browser extension for native quantum domains |
 
 Ecosystem and clients:
@@ -141,3 +143,6 @@ Generation archives:
 
 - v1.0, 2026-12-09: initial index. Grouped by wave rung with visibility and role
   per repository; compiled from the account's repository list on 2026-12-09.
+- v1.1, 2026-12-09: added quantum-internet (new public repo, quantum internet vs
+  quantum web delineation) and qnc-native (private, hybrid post-quantum record
+  signing for the QNS naming layer).
