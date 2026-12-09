@@ -1,6 +1,6 @@
 # Repository Reference Index: The Wave Ladder on github.com/aevov
 
-Repository: quantum-web-standards. Status: index, v1.3, 2026-12-09.
+Repository: quantum-web-standards. Status: index, v1.4, 2026-12-09.
 Account: github.com/aevov (178 repositories as of 2026-12-09).
 
 This index names every repository referenced by WAVE-LADDER.md, grouped by wave
@@ -93,7 +93,7 @@ Specifications (this repository and siblings):
 | [qns-specification](https://github.com/aevov/qns-specification) | PUBLIC | QNS foundation specification |
 | [qns](https://github.com/aevov/qns) | PUBLIC | Quantum Name Service — `.q` domain naming infrastructure for Web 5 |
 | [q3-storage-specification](https://github.com/aevov/q3-storage-specification) | PUBLIC | Q3 storage specification |
-| [qnc-native](https://github.com/aevov/qnc-native) | PRIVATE | Hybrid post-quantum record signing for the QNS naming layer — ML-DSA-65 bound to BIP-340 |
+| [qnc-native](https://github.com/aevov/qnc-native) | PUBLIC | Hybrid post-quantum record signing for the QNS naming layer — ML-DSA-65 bound to BIP-340. Made readable without credentials 2026-12-09 at commit `d5f2a03`; it carries the dated dependency-pin record that predates the 2026-11-30 Anthropic lattices release, with its tests and mutation sweep, and `PROVENANCE.md` there separates the anchors a stranger can open from the ones held in the private `cr8OS-complete-quantum` |
 | [quantum-domains-extension](https://github.com/aevov/quantum-domains-extension) | PUBLIC | Browser extension for native quantum domains |
 
 Ecosystem and clients:
@@ -166,3 +166,11 @@ Generation archives:
 - v1.3, 2026-12-09: re-pointed the manifest anchor to auf-papers commit 4ff130a,
   which adds the notice issue-date record and the [NAME-FORM] description change;
   the published PDF digests are unchanged from 38f6b02.
+- v1.4, 2026-12-09: qnc-native changed from PRIVATE to PUBLIC. Read back at
+  2026-12-09T23:24:50Z: `https://api.github.com/repos/aevov/qnc-native` returns 200 with
+  `visibility public` to an unauthenticated client, and all 13 tracked paths return 200 over
+  raw.githubusercontent.com at commit d5f2a03, including `README.md` (19,262 bytes,
+  sha256 starting `ebc913ea41b8ffd9`) and `PROVENANCE.md`. `cr8OS-complete-quantum` and
+  `aevov-priority-dossier` remain private, so the anchors inside those two repositories stay
+  unreadable from outside; that split is stated in qnc-native's own PROVENANCE.md rather than left
+  for a reader to discover.
