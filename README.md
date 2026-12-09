@@ -15,6 +15,8 @@ This repository contains the protocol specifications for the QDP (Quantum Domain
 | [QNS Protocol](qns-protocol/) | Resolution protocol for `.q` domains | v1.0 Stable |
 | [QDR Format](qdr-format/) | Data format for domain records | v1.0 Stable |
 | [QDP Framework](qdp-framework/) | Overall architecture and vision | v0.1 Draft |
+| [Wave Ladder](WAVE-LADDER.md) | The waves of AI, the waves of the web, and the AUF quantum-web ladder | v1.0 |
+| [Reference Index](REFERENCES.md) | All wave-ladder repositories on github.com/aevov | v1.0 |
 
 ## Quick Links
 
@@ -23,6 +25,7 @@ This repository contains the protocol specifications for the QDP (Quantum Domain
 | **QNS** | Quantum Name Service — resolves `.q` domains |
 | **QDR** | Quantum Domain Record — structured data format |
 | **QDP** | Quantum Domain Protocol — umbrella framework |
+| **Wave Ladder** | Context document: external AI/web wave literature mapped to the AUF wave ladder |
 
 ## Architecture
 

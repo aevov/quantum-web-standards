@@ -1,0 +1,143 @@
+# Repository Reference Index: The Wave Ladder on github.com/aevov
+
+Repository: quantum-web-standards. Status: index, v1.0, 2026-12-09.
+Account: github.com/aevov (178 repositories as of 2026-12-09).
+
+This index names every repository referenced by WAVE-LADDER.md, grouped by wave
+rung, with visibility and role. Private repositories are named for provenance;
+their contents are not described here. Forks of third-party projects are excluded.
+
+Visibility legend: PUBLIC = readable by anyone. PRIVATE = restricted to the owner.
+
+---
+
+## Wave 3 — NeuroSymbolic Web (Web 3)
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [Aevov-Web3](https://github.com/aevov/Aevov-Web3) | PUBLIC | The original NeuroSymbolic architecture for Web3 (PHP) |
+| [aev-dev](https://github.com/aevov/aev-dev) | PUBLIC | Web 3 Aevov ML system in Go, extending Aevov-Web3 |
+| [NeuroSymbolic-Cognition-for-Physical-Thermodynamic-Organism-Substrate](https://github.com/aevov/NeuroSymbolic-Cognition-for-Physical-Thermodynamic-Organism-Substrate) | PUBLIC | The global-brain / cultural-resonance framework |
+| [Aevov-NeuroSymbolic-NeuroResonance-root](https://github.com/aevov/Aevov-NeuroSymbolic-NeuroResonance-root) | PUBLIC | Root system architecture; parent provenance of AUF |
+| [wakanda-tech-3.0](https://github.com/aevov/wakanda-tech-3.0) | PUBLIC | Generation 3.0 archive — "The Foundation (Web3 Legacy)" |
+
+## Wave 3.5 — Neuroresonance Theory (NRT)
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [neuroresonance-theory](https://github.com/aevov/neuroresonance-theory) | PUBLIC | Wave 4 AI — collective quantum intelligence via Kuramoto synchronization (theory) |
+| [neuronance-the-worlds-only-neurological-resonance-framework](https://github.com/aevov/neuronance-the-worlds-only-neurological-resonance-framework) | PUBLIC | Neuroresonance evaluation framework (RCB, MTI, APB benchmarks) |
+
+NRT record: Zenodo DOI 10.5281/zenodo.19228432 ("Wave 3.5 of the Afolabi Unified
+Framework").
+
+## Wave 4 — AUF and the quantum mesh (Web 4)
+
+Theory and framework:
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [afolabi-unified-framework](https://github.com/aevov/afolabi-unified-framework) | PUBLIC | AUF root repository — physics-first foundation |
+| [auf-intelligence-suite](https://github.com/aevov/auf-intelligence-suite) | PUBLIC | Computationally verifiable AUF implementation |
+| [auf-papers](https://github.com/aevov/auf-papers) | PUBLIC | AUF paper collection |
+| [quantum-mirror-theory](https://github.com/aevov/quantum-mirror-theory) | PUBLIC | QMT — DOI 10.5281/zenodo.18407686 |
+| [ResonancePhysics](https://github.com/aevov/ResonancePhysics) | PUBLIC | Resonance Physics / AFT wave classification — DOI 10.5281/zenodo.18913463 |
+| [alexandria-hub](https://github.com/aevov/alexandria-hub) | PUBLIC | Lineage hub for the Fourth Wave of Computing |
+| [Worlds-Only-Lattice-and-Geometric-Reasoning-Protocol](https://github.com/aevov/Worlds-Only-Lattice-and-Geometric-Reasoning-Protocol) | PUBLIC | Founding of geometric reasoning via lattice computing |
+| [Afolabi-LBM-170T-Lattice](https://github.com/aevov/Afolabi-LBM-170T-Lattice) | PUBLIC | Lattice-Boltzmann substrate, synaptic scale |
+| [Afolabi-LBM-170Q-Lattice](https://github.com/aevov/Afolabi-LBM-170Q-Lattice) | PUBLIC | Lattice-Boltzmann substrate, civilization scale |
+| [Afolabi-LBM-170Qi-Lattice](https://github.com/aevov/Afolabi-LBM-170Qi-Lattice) | PUBLIC | Lattice-Boltzmann substrate, planetary scale |
+| [Afolabi-LBM-170S-Lattice](https://github.com/aevov/Afolabi-LBM-170S-Lattice) | PUBLIC | Lattice-Boltzmann substrate, stellar scale |
+| [Afolabi-LBM-170B-Lattice](https://github.com/aevov/Afolabi-LBM-170B-Lattice) | PUBLIC | Lattice-Boltzmann substrate, sovereign lattice space |
+
+Languages and logic:
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [acl-3.0](https://github.com/aevov/acl-3.0) | PUBLIC | Atomic Control Logic — semantic glyph library |
+| [apl-open-core](https://github.com/aevov/apl-open-core) | PUBLIC | APL open core — hardware-native neurosymbolic language |
+| [APLO](https://github.com/aevov/APLO) | PUBLIC | APL Orion — space-oriented 3-bit encoding successor |
+| [qlvm](https://github.com/aevov/qlvm) | PRIVATE | Quantum assembly VM — base-20 arithmetic, QISD, QIDC |
+
+Protocol stack:
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [httq-proto](https://github.com/aevov/httq-proto) | PUBLIC | HTTQ — Hyper-Text Transport Quantum specification |
+| [aevovq3-native](https://github.com/aevov/aevovq3-native) | PRIVATE | HTTQ stack rewritten in pure Aifa/QLVM |
+| [aevmesh](https://github.com/aevov/aevmesh) | PRIVATE | AevMesh mesh networking |
+| [quantum-mesh-sdk](https://github.com/aevov/quantum-mesh-sdk) | PUBLIC | SDK for dApps on the QNS/HTTQ network |
+| [nara-engine](https://github.com/aevov/nara-engine) | PUBLIC | Nara Engine — orchestration backplane, HTTQ handling |
+| [quantumfs](https://github.com/aevov/quantumfs) | PRIVATE | QuantumFS — quantum-aware state storage |
+| [aevovq3](https://github.com/aevov/aevovq3) | PRIVATE | Empress seed storage, COD conductor mesh, qhive compression |
+
+Generation and evaluation archives:
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [wakanda-tech-4.0](https://github.com/aevov/wakanda-tech-4.0) | PUBLIC | Generation 4.0 archive — "The Bridge (Web4 Production)" |
+| [Aevov-Web4](https://github.com/aevov/Aevov-Web4) | PRIVATE | Web4 line |
+| [Web-4-aevov-pattern-engine-master](https://github.com/aevov/Web-4-aevov-pattern-engine-master) | PRIVATE | Web 4 AI pattern engine |
+| [wave4-benchmarks](https://github.com/aevov/wave4-benchmarks) | PRIVATE, archived | Wave 4 evaluation suite |
+| [neuronance-architecture](https://github.com/aevov/neuronance-architecture) | PRIVATE | Lattice architecture: AUF wave ladder, device classes, falsifiability criteria |
+| [aevov-priority-dossier](https://github.com/aevov/aevov-priority-dossier) | PRIVATE | Priority dossier — provenance anchors, hash manifests, RFC 3161 seal |
+
+## Wave 5 — the Quantum Web (Web 5)
+
+Specifications (this repository and siblings):
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [quantum-web-standards](https://github.com/aevov/quantum-web-standards) | PUBLIC | This repository — QNS protocol, QDR format, QDP framework, wave-ladder context |
+| [qns-specification](https://github.com/aevov/qns-specification) | PUBLIC | QNS foundation specification |
+| [qns](https://github.com/aevov/qns) | PUBLIC | Quantum Name Service — `.q` domain naming infrastructure for Web 5 |
+| [q3-storage-specification](https://github.com/aevov/q3-storage-specification) | PUBLIC | Q3 storage specification |
+| [quantum-domains-extension](https://github.com/aevov/quantum-domains-extension) | PUBLIC | Browser extension for native quantum domains |
+
+Ecosystem and clients:
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [the-luci-project](https://github.com/aevov/the-luci-project) | PRIVATE | Ecosystem hub — entry point to the Quantum Web (Web 5.0) |
+| [lucia-browser](https://github.com/aevov/lucia-browser) | PUBLIC | Lucia — open-source community browser edition |
+| [luci-browser](https://github.com/aevov/luci-browser) | PRIVATE | Luci browser |
+| [luci-premium-hub](https://github.com/aevov/luci-premium-hub) | PUBLIC | Luci premium hub |
+| [aevovq3-quantum](https://github.com/aevov/aevovq3-quantum) | PRIVATE | Quantum-network build served over HTTQ + AFT-Q + BIDC |
+
+Substrate and OS:
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [cr8OS-complete-quantum](https://github.com/aevov/cr8OS-complete-quantum) | PRIVATE | The complete quantum OS repository (contains quantum-web/ design tree) |
+| [cr8oskernel](https://github.com/aevov/cr8oskernel) | PRIVATE | cr8OS quantum-native kernel |
+| [Cr8OS-3.0](https://github.com/aevov/Cr8OS-3.0) | PRIVATE | cr8OS 3.0 |
+| [cr8osQ-main](https://github.com/aevov/cr8osQ-main) | PRIVATE | Quantum native OS — Aev mesh + quantumfs + AevIP |
+| [quantumedge](https://github.com/aevov/quantumedge) | PRIVATE | Quantum edge |
+| [aevq](https://github.com/aevov/aevq) | PRIVATE | AEVQ |
+| [senton-studio](https://github.com/aevov/senton-studio) | PRIVATE | Senton Studio desktop host |
+| [senton-supernova](https://github.com/aevov/senton-supernova) | PRIVATE | Senton Supernova public-facing surface |
+| [senton-thermic-bridge](https://github.com/aevov/senton-thermic-bridge) | PRIVATE | Local Senton bridge — mesh-native web search over HTTQ/BIDC |
+
+Generation archives:
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [wakanda-tech-5.0](https://github.com/aevov/wakanda-tech-5.0) | PUBLIC | Generation 5.0 archive — "The Future (Web5 & Beyond)" |
+| [wakanda-4.0-5.0-transition](https://github.com/aevov/wakanda-4.0-5.0-transition) | PRIVATE | Generation 4.0 to 5.0 transition record |
+
+## Wave 6.5 — the Third Computational Paradigm
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [emmanum](https://github.com/aevov/emmanum) | PRIVATE, RESTRICTED | Emmanum papers — Third Computational Paradigm, Wave 6.5; do not redistribute |
+
+## Cross-rung references
+
+- Medium archive of intent: medium.com/@wpwakanda (archived record; not a repository).
+- Zenodo records: DOIs named in WAVE-LADDER.md section 5.
+- Generation lineage chain: wakanda-tech-3.0 → wakanda-tech-4.0 → wakanda-tech-5.0.
+
+## Document history
+
+- v1.0, 2026-12-09: initial index. Grouped by wave rung with visibility and role
+  per repository; compiled from the account's repository list on 2026-12-09.
