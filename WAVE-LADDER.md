@@ -1,6 +1,6 @@
 # Wave Ladder: The Waves of AI, the Waves of the Web, and the AUF Quantum Web Ladder
 
-Repository: quantum-web-standards. Status: specification context document, v1.0, 2026-12-09.
+Repository: quantum-web-standards. Status: specification context document, v1.1, 2026-12-10.
 Author: Babatope Afolabi. Publisher: WPWakanda LLC / Aevov AI Technologies.
 
 ---
@@ -205,7 +205,9 @@ Framework v0.1 draft); qns-specification; qns-whitepaper.
 Repositories: the-luci-project (ecosystem hub, "entry point to the future of the
 Quantum Web — Web 5.0"), luci-browser, lucia-browser (community edition), qns,
 quantum-domains-extension, aevovq3-quantum, q3-storage-specification,
-quantum-web-standards (this repository). Generation archive: wakanda-tech-5.0
+quantum-lattice-cryptography (post-quantum record signing for the QNS naming layer,
+named qnc-native until 2026-12-10), quantum-web-standards (this repository).
+Generation archive: wakanda-tech-5.0
 ("The Future (Web5 & Beyond)"); transition record: wakanda-4.0-5.0-transition.
 
 Status: naming and record-format specifications published in this repository. The
@@ -314,3 +316,8 @@ quantum-internet/paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf.
 - v1.0, 2026-12-09: initial specification context. Wave ladder mapped to external
   AI-wave and web-wave literature; quantum-web substrate positioned against the
   quantum-internet literature.
+- v1.1, 2026-12-10: the Wave 5 repository list names `quantum-lattice-cryptography`, the
+  repository renamed from `qnc-native` that day; REFERENCES.md v1.7 carries the reads,
+  including the 301 on the old URL. This list names repositories rather than crates: the
+  Cargo package inside that repository is still `qnc-native`. No claim in sections 1 to 8
+  changed.

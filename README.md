@@ -15,8 +15,8 @@ This repository contains the protocol specifications for the QDP (Quantum Domain
 | [QNS Protocol](qns-protocol/) | Resolution protocol for `.q` domains | v1.0 Stable |
 | [QDR Format](qdr-format/) | Data format for domain records | v1.0 Stable |
 | [QDP Framework](qdp-framework/) | Overall architecture and vision | v0.1 Draft |
-| [Wave Ladder](WAVE-LADDER.md) | The waves of AI, the waves of the web, and the AUF quantum-web ladder | v1.0 |
-| [Reference Index](REFERENCES.md) | All wave-ladder repositories on github.com/aevov | v1.6 |
+| [Wave Ladder](WAVE-LADDER.md) | The waves of AI, the waves of the web, and the AUF quantum-web ladder | v1.1 |
+| [Reference Index](REFERENCES.md) | All wave-ladder repositories on github.com/aevov | v1.7 |
 
 ## Quick Links
 
@@ -35,7 +35,7 @@ This repository contains the protocol specifications for the QDP (Quantum Domain
 | [qns-specification](https://github.com/aevov/qns-specification) | PUBLIC | QNS protocol specification (distribution copy) |
 | [qns](https://github.com/aevov/qns) | PUBLIC | Quantum Name Service — `.q` naming infrastructure |
 | [httq-proto](https://github.com/aevov/httq-proto) | PUBLIC | HTTQ — Hyper-Text Transport Quantum specification |
-| [qnc-native](https://github.com/aevov/qnc-native) | PUBLIC | Hybrid post-quantum record signing (ML-DSA-65 bound to BIP-340) for the QNS naming layer; opened to unauthenticated reads 2026-12-09 and it carries the dated dependency-pin record |
+| [quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography) | PUBLIC | Hybrid post-quantum record signing (ML-DSA-65 bound to BIP-340) for the QNS naming layer; opened to unauthenticated reads 2026-12-09 and it carries the dated dependency-pin record. Renamed from `qnc-native` on 2026-12-10; the old URL answers 301 to this one |
 
 ## Architecture
 

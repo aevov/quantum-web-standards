@@ -1,6 +1,6 @@
 # Repository Reference Index: The Wave Ladder on github.com/aevov
 
-Repository: quantum-web-standards. Status: index, v1.6, 2026-12-09.
+Repository: quantum-web-standards. Status: index, v1.7, 2026-12-10.
 Account: github.com/aevov (178 repositories as of 2026-12-09).
 
 This index names every repository referenced by WAVE-LADDER.md, grouped by wave
@@ -97,7 +97,7 @@ Specifications (this repository and siblings):
 | [qns-specification](https://github.com/aevov/qns-specification) | PUBLIC | QNS foundation specification |
 | [qns](https://github.com/aevov/qns) | PUBLIC | Quantum Name Service — `.q` domain naming infrastructure for Web 5 |
 | [q3-storage-specification](https://github.com/aevov/q3-storage-specification) | PUBLIC | Q3 storage specification |
-| [qnc-native](https://github.com/aevov/qnc-native) | PUBLIC | Hybrid post-quantum record signing for the QNS naming layer — ML-DSA-65 bound to BIP-340. Made readable without credentials 2026-12-09 at commit `d5f2a03`, tip `74742d7`; it carries the dated dependency-pin record that predates the 2026-11-30 Anthropic lattices release, with its 15 test rows and the 5-mutant sweep of `tools/teeth-sweep.sh` (the separate `tools/qns-pq-teeth.sh` sweep belongs to the private checkout and is not in this repository), and `PROVENANCE.md` there separates the anchors a stranger can open from the ones held in the private `cr8OS-complete-quantum` |
+| [quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography) | PUBLIC | Hybrid post-quantum record signing for the QNS naming layer — ML-DSA-65 bound to BIP-340. Named `qnc-native` until 2026-12-10, when the repository was renamed and given 14 topics; the old URL answers 301 to this one, and the Cargo package inside it is still `qnc-native`. Made readable without credentials 2026-12-09 at commit `d5f2a03`, tip `74742d7`; it carries the dated dependency-pin record that predates the 2026-11-30 Anthropic lattices release, with its 15 test rows and the 5-mutant sweep of `tools/teeth-sweep.sh` (the separate `tools/qns-pq-teeth.sh` sweep belongs to the private checkout and is not in this repository), and `PROVENANCE.md` there separates the anchors a stranger can open from the ones held in the private `cr8OS-complete-quantum` |
 | [quantum-domains-extension](https://github.com/aevov/quantum-domains-extension) | PUBLIC | Browser extension for native quantum domains |
 
 Ecosystem and clients:
@@ -211,3 +211,19 @@ Generation archives:
 
   The same shape appeared once outside this file, at `luci-qip` in quantum-internet's README,
   and was corrected in the same pass.
+- v1.7, 2026-12-10: the repository this index called `qnc-native` was renamed to
+  `quantum-lattice-cryptography`, and the Wave 5 row now carries the new name and link. Reads:
+  `gh repo rename` returned rc 0 at 2026-12-10T14:46:29Z; `https://github.com/aevov/qnc-native`
+  answers HTTP 301 with `location: https://github.com/aevov/quantum-lattice-cryptography` (read
+  14:46:39Z, and following it ends 200 at the new URL); `https://api.github.com/repos/aevov/qnc-native`
+  answers 301 to `api.github.com/repositories/1486255797`; the new name answers 200 on both the
+  web and the API. The repository carries the description "Home of quantum lattice cryptography:
+  FIPS 204 ML-DSA-65 bound to BIP-340 for the cr8OS / QNS record layer" and 14 topics
+  (`bip-340`, `cr8os`, `digital-signature`, `fips-204`, `hybrid-signature`,
+  `lattice-cryptography`, `ml-dsa`, `post-quantum`, `post-quantum-cryptography`, `qns`,
+  `quantum-web`, `rust`, `schnorr`, `signature-binding`), read back from two endpoints at
+  14:47:24Z. A rename does not change history: the tip before it was `74742d7`.
+  The Cargo package inside is still named `qnc-native` and is still `publish = false`, so prose
+  in other documents that names `qnc-native` as the crate remains correct; this row names the
+  repository. The dated rows above (v1.1, v1.4, v1.5) name it as it was named when they were
+  written and are not rewritten. WAVE-LADDER.md v1.1 adds the repository to the Wave 5 list.
