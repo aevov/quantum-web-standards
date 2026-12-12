@@ -92,6 +92,13 @@ record names Ifá cosmology as the root, then the condition set in
 [aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) that formalises it, then the
 records these pages render.
 
+The governance record those positions produce is published as a Space at
+[spaces/wpwakanda/laws-of-sentience](https://huggingface.co/spaces/wpwakanda/laws-of-sentience): six sentences
+on machine sentience and sapience, each quoted from one of three PDFs pinned by SHA-256, with the differences
+between those copies listed rather than reconciled and resonance defined in the etymological sense the copy
+carrying the definition supplies. The derivation runs from that position to the governance record, so the
+specifications these pages render supply it no premise and it supplies none to them.
+
 ## License
 
 All specifications are released under [CC BY 4.0](LICENSE).
