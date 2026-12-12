@@ -31,6 +31,8 @@ This repository contains the protocol specifications for the QDP (Quantum Domain
 
 | Repository | Visibility | Role |
 |-----------|-------------|------|
+| [philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence) | PUBLIC | The seven position papers the estate's condition set formalises, with the attribution record naming Ifá cosmology as the root; also pages at [spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence) |
+| [physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) | PUBLIC | Conditions D-1 to D-4 and SEC-1 to SEC-4, the realisation of that position and the qualification a substrate claim has to satisfy |
 | [quantum-internet](https://github.com/aevov/quantum-internet) | PUBLIC | The physical-layer quantum internet program and its delineation from the quantum web |
 | [qns-specification](https://github.com/aevov/qns-specification) | PUBLIC | QNS protocol specification (distribution copy) |
 | [qns](https://github.com/aevov/qns) | PUBLIC | Quantum Name Service — `.q` naming infrastructure |
