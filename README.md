@@ -73,6 +73,25 @@ These specifications are being prepared for IETF submission:
 https://qns.cr8os.cloud/v1/
 ```
 
+## Published pages
+
+The specification set this repository carries is rendered as pages at
+[spaces/wpwakanda/quantum-web](https://huggingface.co/spaces/wpwakanda/quantum-web), served from
+https://wpwakanda-quantum-web.static.hf.space: an index of the five records, a status page reproducing the
+QNS Protocol v1.0 Stable, QDR Format v1.0 Stable and QDP Framework v0.1 Draft rows as this repository records
+them, and a wave-ladder page giving the DOI or repository each rung is dated by.
+The sibling records for the other layers are
+[spaces/wpwakanda/quantum-internet](https://huggingface.co/spaces/wpwakanda/quantum-internet) and
+[spaces/wpwakanda/qns](https://huggingface.co/spaces/wpwakanda/qns); the estate index is
+[spaces/wpwakanda/aevov-site](https://huggingface.co/spaces/wpwakanda/aevov-site).
+
+The pages restate the documents published in this repository and add no claim.
+The derivation order the estate records is the position in
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution
+record names Ifá cosmology as the root, then the condition set in
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) that formalises it, then the
+records these pages render.
+
 ## License
 
 All specifications are released under [CC BY 4.0](LICENSE).
