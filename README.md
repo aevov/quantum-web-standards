@@ -38,6 +38,7 @@ This repository contains the protocol specifications for the QDP (Quantum Domain
 | [qns](https://github.com/aevov/qns) | PUBLIC | Quantum Name Service — `.q` naming infrastructure |
 | [httq-proto](https://github.com/aevov/httq-proto) | PUBLIC | HTTQ — Hyper-Text Transport Quantum specification |
 | [quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography) | PUBLIC | Hybrid post-quantum record signing (ML-DSA-65 bound to BIP-340) for the QNS naming layer; opened to unauthenticated reads 2026-12-09 and it carries the dated dependency-pin record. Renamed from `qnc-native` on 2026-12-10; the old URL answers 301 to this one |
+| [aevcoin](https://github.com/aevov/aevcoin) | PUBLIC | The designated AevCoin record (AEV, Proof-of-Coherence): the credential its section 8 settles over the `.q` name and HTTQ transport specified here, read at the Quantum layer and expressed so the Web3 and Web4 layers can settle against it. Read as public, HTTP 200 to an unauthenticated request, on 2026-12-13. This repository carries no supply, no emission schedule and no mint rule, and that record carries no wave-ladder criterion |
 
 ## Architecture
 
