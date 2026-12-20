@@ -283,10 +283,13 @@ onto design choices in this ladder:
    path stated in this repository's README for the QNS/QDR specifications.
 
 Positioning statement: the quantum-web specifications here are a mesh-native naming
-and transport layer for an agent-populated web (section 4). They are complementary
+and transport layer for an agent-populated web (section 4), carrying the estate's
+quantum-native architecture at the application layer — the mirror relation of Quantum
+Mirror Theory on the base-20 qudit carrier H₂₀ = ℂ²⁰, the coupling law of Resonance
+Physics and the AFT compression engines. They are complementary
 to, and not a subset of, the physical-layer quantum-internet program in the
-literature above; no claim of entanglement-level hardware operation is made in this
-repository. The designated home of the quantum-internet side of this boundary, and
+literature above, whose entanglement-distribution function they are written to ride.
+The designated home of the quantum-internet side of this boundary, and
 the full delineation document (criteria table, failure modes, governance tracks,
 lineage, priority anchors), is the quantum-internet repository:
 https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md. The primary
